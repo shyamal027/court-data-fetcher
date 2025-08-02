@@ -12,10 +12,27 @@ Official Website: https://delhihighcourt.nic.in/
 - Bootstrap-based responsive UI
 
 ## 🧪 CAPTCHA Strategy
-Delhi High Court may show view-state tokens or CAPTCHA-like challenges.
+
+Delhi High Court may show view-state tokens or CAPTCHA-like challenges.  
 For this demo:
-- We use a placeholder HTML fetch to simulate scraping
+- We use a placeholder HTML fetch to simulate scraping  
 - In future: headless browser (Playwright), or integrate manual token input
+
+### 🧪 Sample Test Case
+Try using the following test case in the UI:
+
+- Case Type: `WPC`  
+- Case Number `1234`  
+- Filing Year `2024`
+
+You will receive simulated output like:
+
+- Parties John Doe vs State  
+- Filing Date 2023-01-01  
+- Next Hearing 2025-08-15  
+- Latest Order Link [Sample PDF](#)
+
+---
 
 ## ⚙️ Setup Instructions
 ```bash
@@ -37,5 +54,5 @@ pip install -r requirements.txt
 # Step 4: Run the app
 python run.py
 
-#Step 5: 
+# Step 5: 
 Visit http://127.0.0.1:5000
